@@ -7,8 +7,8 @@ const RESOURCES = {"assets/AssetManifest.bin": "693635b5258fe5f1cda720cf224f158c
 "assets/AssetManifest.bin.json": "69a99f98c8b1fb8111c5fb961769fcd8",
 "assets/AssetManifest.json": "2efbb41d7877d10aac9d091f58ccd7b9",
 "assets/FontManifest.json": "dc3d03800ccca4601324923c0b1d6d57",
-"assets/fonts/MaterialIcons-Regular.otf": "ae1670893b1526ddf0d253322ea2fb40",
-"assets/NOTICES": "356e5dbcb65b09ad5077ed42cd6bec83",
+"assets/fonts/MaterialIcons-Regular.otf": "937bfdd8f6355fb2414ef61148d715a4",
+"assets/NOTICES": "3ab79826ffc12a6d9c0abf7c02610eca",
 "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf": "33b7d9392238c04c131b6ce224e13711",
 "assets/shaders/ink_sparkle.frag": "ecc85a2e95f5e9f53123dcaf8cb9b6ce",
 "canvaskit/canvaskit.js": "140ccb7d34d0a55065fbd422b843add6",
@@ -25,7 +25,7 @@ const RESOURCES = {"assets/AssetManifest.bin": "693635b5258fe5f1cda720cf224f158c
 "canvaskit/skwasm_heavy.wasm": "8034ad26ba2485dab2fd49bdd786837b",
 "favicon.png": "529c559b7e24444eb65ef442c3d6ccea",
 "flutter.js": "888483df48293866f9f41d3d9274a779",
-"flutter_bootstrap.js": "29ad5ece1c57abd2d780893383b083e0",
+"flutter_bootstrap.js": "c3e0ce0489d83bb0b27ab8baf960150c",
 "icons/apple-touch-icon.png": "8ed19309b71e3fa657da2ae4a5be021e",
 "icons/Icon-192.png": "eb98acb96b04a9eb93374c5f8ecbbde2",
 "icons/Icon-512.png": "7f0e7f1801fe8786295796878bba3632",
@@ -33,8 +33,9 @@ const RESOURCES = {"assets/AssetManifest.bin": "693635b5258fe5f1cda720cf224f158c
 "icons/Icon-maskable-512.png": "8680a1629d73dd80374326f25416a661",
 "index.html": "3939506cbccf416c4e2bfe45f897e6ec",
 "/": "3939506cbccf416c4e2bfe45f897e6ec",
-"main.dart.js": "f0eb41d5e7fee335193142e9a0b5c739",
+"main.dart.js": "3c542aa2e2e462a36e30f82b3e9a65b2",
 "manifest.json": "65c3512bd898076c80a0ecde5c5038c5",
+"modello-unita.xlsx": "80455a585b38b453eb7c94695f8fa72e",
 "version.json": "611c8ed9730b2656bb9528808f1e60f1"};
 // The application shell files that are downloaded before a service worker can
 // start.
