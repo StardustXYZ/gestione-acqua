@@ -25,7 +25,7 @@ const RESOURCES = {"assets/AssetManifest.bin": "693635b5258fe5f1cda720cf224f158c
 "canvaskit/skwasm_heavy.wasm": "8034ad26ba2485dab2fd49bdd786837b",
 "favicon.png": "529c559b7e24444eb65ef442c3d6ccea",
 "flutter.js": "888483df48293866f9f41d3d9274a779",
-"flutter_bootstrap.js": "9d7415c4d675634d31c1f594e70c4e81",
+"flutter_bootstrap.js": "e4e7fbc7ff656c8637fd0974560cca0a",
 "icons/apple-touch-icon.png": "8ed19309b71e3fa657da2ae4a5be021e",
 "icons/Icon-192.png": "eb98acb96b04a9eb93374c5f8ecbbde2",
 "icons/Icon-512.png": "7f0e7f1801fe8786295796878bba3632",
@@ -33,7 +33,7 @@ const RESOURCES = {"assets/AssetManifest.bin": "693635b5258fe5f1cda720cf224f158c
 "icons/Icon-maskable-512.png": "8680a1629d73dd80374326f25416a661",
 "index.html": "f379812485bab6a510f6c35afab1ab69",
 "/": "f379812485bab6a510f6c35afab1ab69",
-"main.dart.js": "2ca2483773b5c54e22afc4250c575390",
+"main.dart.js": "cf034e7d9fad370a06321a31e8c74bfc",
 "manifest.json": "4b31be9f95fa6f60ab56496afa70ed87",
 "modello-unita.xlsx": "80455a585b38b453eb7c94695f8fa72e",
 "version.json": "611c8ed9730b2656bb9528808f1e60f1"};
